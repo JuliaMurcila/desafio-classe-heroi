@@ -1,5 +1,5 @@
 let name = "Nome"
-console.log ("Digite o nome do seu personagem " + name)
+console.log ("Digite o nome do seu personagem ")
 let XP = 3000
 console.log ("Seu personagem: " + name + " possui " + XP + " pontos de XP")
 if (XP < 1000) {
